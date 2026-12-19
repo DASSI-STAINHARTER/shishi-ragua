@@ -16,3 +16,6 @@
 ## הרצה מקומית
 
 בשני חלונות נפרדים: `npm install` ואז `npm start` בתיקיית `server`, ו-`npm install` ואז `npm run dev` בתיקיית `client`.
+## האתר בענן
+
+http://51.21.202.223
