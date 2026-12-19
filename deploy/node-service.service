@@ -1,0 +1,14 @@
+[Unit]
+Description=Shishi Ragua Node.js server
+After=network.target
+
+[Service]
+User=ubuntu
+Environment=PORT=4000
+Environment=DATA_FILE=/home/ubuntu/data/tasks.json
+ExecStart=/usr/bin/node /home/ubuntu/shishi-ragua/server/index.js
+WorkingDirectory=/home/ubuntu/shishi-ragua/server
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
